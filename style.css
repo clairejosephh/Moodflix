@@ -1,0 +1,189 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    color: white;
+    background-color: black;
+    overflow-x: hidden;
+}
+
+/* Background */
+body::before {
+    content: "";
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: url("cinema-bg.jpg") center center / cover no-repeat;
+    z-index: -2;
+}
+body::after {
+    content: "";
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to top, rgba(0,0,0,0.9), rgba(0,0,0,0.7), rgba(0,0,0,0.9));
+    z-index: -1;
+}
+
+/* Glass container */
+.glass-container {
+    background: rgba(0,0,0,0.6);
+    backdrop-filter: blur(12px);
+    padding: 40px;
+    margin: 40px;
+    border-radius: 20px;
+}
+
+/* Hero */
+.hero {
+    text-align: center;
+    margin-bottom: 40px;
+}
+.hero h1 { font-size: 3rem; letter-spacing: 3px; margin-bottom: 10px; }
+.ai-status { margin-top: 10px; opacity: 0.8; }
+
+/* Neon Violet Heading for MOODFLIX */
+.hero h1 {
+    font-size: 3rem;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+    color: #8a2be2; /* violet */
+    text-shadow:
+        0 0 5px #8a2be2,
+        0 0 10px #8a2be2,
+        0 0 20px #8a2be2,
+        0 0 40px #8a2be2,
+        0 0 80px #8a2be2;
+}
+/* Buttons */
+button {
+    background-color: #e50914;
+    border: none;
+    padding: 12px 25px;
+    color: white;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+button:hover { background-color: #b20710; transform: scale(1.05); }
+
+/* Stickers Grid */
+.sticker-grid {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 20px;
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+}
+.sticker-box {
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    text-align: center;
+    padding: 10px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+.sticker-box:hover { transform: scale(1.08); box-shadow: 0 8px 20px rgba(229,9,20,0.5); }
+.sticker-box img { width: 100%; aspect-ratio: 1/1; object-fit: cover; border-radius: 12px; }
+.sticker-box p { margin-top: 10px; font-weight: bold; color: white; }
+
+/* Movies Section */
+.movies-section { margin-top: 40px; text-align: center; }
+.movies-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(180px,1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+.movie-card {
+    background: rgba(255,255,255,0.08);
+    padding: 10px;
+    border-radius: 12px;
+    text-align: center;
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+.movie-card img { width: 100%; border-radius: 12px; }
+.movie-card:hover { transform: scale(1.05); box-shadow: 0 5px 20px rgba(229,9,20,0.5); }
+/* ============================= */
+/* POLL SECTION */
+#poll-select {
+    margin-top: 10px;
+    padding: 8px 12px;
+    font-size: 16px;
+    border-radius: 6px;
+    border: none;
+    background: rgba(255,255,255,0.08);
+    color: white;
+    cursor: pointer;
+}
+#poll-select option {
+    background-color: black;
+    color: white;
+}
+
+.poll-section {
+   
+    margin-top: 50px;
+    text-align: center;
+
+}
+
+.poll-section h2 {
+    margin-bottom: 20px;
+   
+}
+
+/* Each poll movie box */
+.poll-movie {
+    display: inline-block;
+    margin: 10px;
+    padding: 10px;
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 15px;
+    cursor: pointer;
+    transition: transform 0.3s ease, border 0.3s ease;
+    width: 120px; /* fixed width for clarity */
+}
+
+.poll-movie img {
+    width: 100%;
+    aspect-ratio: 2/3;  /* poster shape */
+    object-fit: cover;
+    border-radius: 12px;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.poll-movie.selected {
+    border: 3px solid #e50914;
+    background: rgba(229, 9, 20, 0.2);
+}
+
+#poll-result {
+    margin-top: 20px;
+    font-weight: bold;
+    color: #fff;
+}
+
+#vote-btn {
+    margin-top: 15px;
+    padding: 10px 25px;
+    font-size: 16px;
+    background-color: #e50914;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#vote-btn:hover {
+    background-color: #b20710;
+    transform: scale(1.05);
+}
+
+/* Footer */
+footer { text-align: center; margin-top: 50px; opacity: 0.7; }

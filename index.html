@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>MoodFlix 🎬</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="glass-container">
+
+    <!-- HERO -->
+    <header class="hero">
+        <h1>MOODFLIX AI</h1>
+        <p>Emotion Intelligence Movie Engine</p>
+        <div class="ai-status">AI System Active</div>
+        <br>
+        <button id="surprise-btn">🎲 Surprise Me</button>
+    </header>
+
+    <!-- EMOTION STICKERS -->
+    <section class="emotion-section">
+        <h2>How Are You Feeling Today?</h2>
+        <div class="sticker-grid">
+            <div class="sticker-box" data-emotion="Happy"><img src="stickers/happy.jpg.jpeg"><p>Happy</p></div>
+            <div class="sticker-box" data-emotion="Sad"><img src="stickers/sad.jpg.jpeg"><p>Sad</p></div>
+            <div class="sticker-box" data-emotion="Romantic"><img src="stickers/romance.jpg.jpeg"><p>Romantic</p></div>
+            <div class="sticker-box" data-emotion="Thriller"><img src="stickers/thriller.jpg.jpeg"><p>Thrilled</p></div>
+            <div class="sticker-box" data-emotion="Motivated"><img src="stickers/motivated.jpg.jpeg"><p>Motivated</p></div>
+            <div class="sticker-box" data-emotion="Adventurous"><img src="stickers/adventurous.jpg.jpeg"><p>Adventurous</p></div>
+            <div class="sticker-box" data-emotion="Chill"><img src="stickers/chill.jpg.jpeg"><p>Chill</p></div>
+            <div class="sticker-box" data-emotion="MindBlown"><img src="stickers/mindblown.jpg.jpeg"><p>Mind Blown</p></div>
+            <div class="sticker-box" data-emotion="Lonely"><img src="stickers/lonely.jpg.jpeg"><p>Lonely</p></div>
+            <div class="sticker-box" data-emotion="Nostalgic"><img src="stickers/nostu.jpg.jpeg"><p>Nostalgic</p></div>
+            <div class="sticker-box" data-emotion="Angry"><img src="stickers/angry.jpg.jpeg"><p>Angry</p></div>
+            <div class="sticker-box" data-emotion="Curious"><img src="stickers/curious.jpg.jpeg"><p>Curious</p></div>
+            <div class="sticker-box" data-emotion="Inspired"><img src="stickers/inspired.jpg.jpeg"><p>Inspired</p></div>
+            <div class="sticker-box" data-emotion="Fearful"><img src="stickers/feary.jpg.jpeg"><p>Fearful</p></div>
+            <div class="sticker-box" data-emotion="Confused"><img src="stickers/confused.jpg.jpeg"><p>Confused</p></div>
+            <div class="sticker-box" data-emotion="Excited"><img src="stickers/excited.jpg.jpeg"><p>Excited</p></div>
+        </div>
+    </section>
+
+    <!-- MOVIES SECTION -->
+     <section class="poll-section" id="poll-section">
+  <h2>🎬 Group Poll: What Should We Watch?</h2>
+  
+  <div id="poll-movies">
+    <!-- Movies options will appear here dynamically -->
+  </div>
+  <select id="poll-select">
+    <option value="">-- Select Movie --</option>
+</select>
+
+  <button id="vote-btn">Vote</button>
+  <div id="poll-result"></div>
+</section>
+    <section class="movies-section" id="movies-section">
+        <h2>Recommended Movies</h2>
+        <div class="movies-grid" id="movies-grid"></div>
+        <button id="see-more-btn" style="display:none;">See More</button>
+    </section>
+
+    <footer>
+        <p>Built with ❤️ for Tink Her Hack 4.0</p>
+    </footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
